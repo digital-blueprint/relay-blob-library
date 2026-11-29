@@ -1677,16 +1677,16 @@
         },
         {
             "name": "web-token/jwt-library",
-            "version": "4.2.8",
+            "version": "4.2.9",
             "source": {
                 "type": "git",
                 "url": "https://github.com/web-token/jwt-library.git",
-                "reference": "a1909b6b7c9171529f65e6bb6ecae615cd8a92ed"
+                "reference": "0802df01b4246c8d535c7d8a37e5af1470ae067e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/web-token/jwt-library/zipball/a1909b6b7c9171529f65e6bb6ecae615cd8a92ed",
-                "reference": "a1909b6b7c9171529f65e6bb6ecae615cd8a92ed",
+                "url": "https://api.github.com/repos/web-token/jwt-library/zipball/0802df01b4246c8d535c7d8a37e5af1470ae067e",
+                "reference": "0802df01b4246c8d535c7d8a37e5af1470ae067e",
                 "shasum": ""
             },
             "require": {
@@ -1750,7 +1750,7 @@
                 "symfony"
             ],
             "support": {
-                "source": "https://github.com/web-token/jwt-library/tree/4.2.8"
+                "source": "https://github.com/web-token/jwt-library/tree/4.2.9"
             },
             "funding": [
                 {
@@ -1762,8 +1762,8 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-11-23T18:54:04+00:00",
-            "published-time": "2026-11-23T20:56:34+00:00"
+            "time": "2026-11-29T09:33:44+00:00",
+            "published-time": "2026-11-29T10:13:27+00:00"
         }
     ],
     "packages-dev": [
